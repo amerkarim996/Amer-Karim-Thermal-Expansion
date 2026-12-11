@@ -1,0 +1,12 @@
+{
+  "name": "amer-karim-thermal-expansion",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Thermal expansion: linear, areal and volume expansion, the apparent expansion of a liquid and bimetallic strips, by Amer Karim",
+  "type": "commonjs",
+  "scripts": {
+    "test": "node --test"
+  },
+  "license": "MIT",
+  "author": "Amer Karim"
+}
